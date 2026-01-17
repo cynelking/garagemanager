@@ -1,0 +1,203 @@
+/* Styles pour les images dynamiques et l'interface professionnelle */
+
+/* Fond avec images */
+.hero-section {
+    @apply relative h-64 md:h-80 bg-gradient-to-r from-blue-600 to-blue-800 overflow-hidden rounded-xl shadow-lg;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-overlay {
+    @apply absolute inset-0 bg-gradient-to-r from-blue-900/60 to-transparent;
+}
+
+.hero-content {
+    @apply relative z-10 h-full flex flex-col justify-center items-start px-8 text-white;
+}
+
+/* Cartes avec images */
+.image-card {
+    @apply relative overflow-hidden rounded-lg shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+}
+
+.image-card img {
+    @apply w-full h-40 object-cover opacity-80 hover:opacity-100 transition-opacity duration-300;
+}
+
+/* Navigation améliorée */
+.nav-enhanced {
+    @apply bg-gradient-to-r from-blue-800 via-blue-700 to-blue-800 shadow-xl;
+    border-bottom: 4px solid #3b82f6;
+}
+
+.nav-logo {
+    @apply flex items-center group cursor-pointer;
+}
+
+.nav-logo img {
+    @apply w-10 h-10 rounded-full shadow-lg group-hover:shadow-xl transition-shadow;
+    margin-right: 0.75rem;
+}
+
+/* Sections avec dégradés */
+.section-hero {
+    @apply bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white rounded-xl shadow-xl overflow-hidden;
+}
+
+.section-content {
+    @apply relative z-10 p-8;
+}
+
+.section-bg-image {
+    @apply absolute inset-0 opacity-20 -z-10;
+}
+
+/* Badges avec images */
+.badge-image {
+    @apply inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-gradient-to-r;
+}
+
+.badge-image img {
+    @apply w-6 h-6 rounded-full shadow;
+}
+
+/* Boutons avec images */
+.btn-image {
+    @apply flex items-center space-x-3 px-6 py-4 rounded-lg shadow-lg hover:shadow-xl transition-all duration-200;
+    background: linear-gradient(135deg, var(--tw-gradient-stops));
+}
+
+.btn-image img {
+    @apply w-12 h-12 rounded-lg shadow object-cover;
+}
+
+/* Statistiques améliorées */
+.stat-box {
+    @apply bg-white rounded-lg shadow-lg border border-gray-100 hover:shadow-2xl transition-all duration-300;
+    overflow: hidden;
+}
+
+.stat-image {
+    @apply w-full h-24 object-cover opacity-70 hover:opacity-100 transition-opacity;
+}
+
+.stat-content {
+    @apply p-6;
+}
+
+/* Tables avec images */
+.table-image {
+    @apply w-12 h-12 rounded-lg shadow-md object-cover;
+}
+
+.table-avatar {
+    @apply w-10 h-10 rounded-full shadow object-cover;
+}
+
+/* Galerie de véhicules */
+.vehicle-gallery {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6;
+}
+
+.vehicle-card {
+    @apply bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 border border-gray-100;
+}
+
+.vehicle-image {
+    @apply w-full h-48 bg-gray-200 object-cover relative;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.vehicle-image img {
+    @apply w-full h-full object-cover;
+}
+
+.vehicle-content {
+    @apply p-6;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* Images responsives */
+.responsive-img {
+    @apply w-full h-auto max-w-full;
+}
+
+/* Overlays pour images */
+.image-overlay {
+    @apply absolute inset-0 bg-black opacity-0 hover:opacity-40 transition-opacity duration-300 rounded;
+}
+
+/* Cartes professionnelles */
+.professional-card {
+    @apply bg-gradient-to-br rounded-xl shadow-lg border border-gray-100 overflow-hidden;
+}
+
+.professional-card-image {
+    @apply w-full h-48 object-cover relative;
+}
+
+.professional-card-content {
+    @apply p-6 relative z-10;
+}
+
+/* Transitions en douceur */
+img {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Filtres pour les images */
+.image-filter-grayscale {
+    filter: grayscale(100%);
+}
+
+.image-filter-grayscale:hover {
+    filter: grayscale(0%);
+}
+
+.image-filter-brightness {
+    filter: brightness(0.9);
+}
+
+.image-filter-brightness:hover {
+    filter: brightness(1);
+}
+
+/* Icônes avec images de fond */
+.icon-with-image {
+    @apply w-16 h-16 rounded-full shadow-lg flex items-center justify-center text-2xl font-bold;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Sections colorées */
+.section-blue {
+    @apply bg-gradient-to-br from-blue-50 to-blue-100;
+}
+
+.section-green {
+    @apply bg-gradient-to-br from-green-50 to-green-100;
+}
+
+.section-red {
+    @apply bg-gradient-to-br from-red-50 to-red-100;
+}
+
+.section-yellow {
+    @apply bg-gradient-to-br from-yellow-50 to-amber-100;
+}

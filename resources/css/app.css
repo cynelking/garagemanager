@@ -1,0 +1,216 @@
+@import 'tailwindcss';
+
+:root {
+    --color-garage-primary: #1e40af;
+    --color-garage-secondary: #059669;
+    --color-garage-accent: #dc2626;
+}
+
+body {
+    @apply font-sans bg-gray-50 text-gray-800 antialiased;
+}
+
+.nav-link {
+    @apply px-3 py-2 rounded-md transition-colors duration-200;
+}
+
+.nav-link:hover {
+    @apply bg-blue-700;
+}
+
+.card {
+    @apply bg-white rounded-lg shadow border border-gray-200 transition-all duration-300;
+}
+
+.card:hover {
+    @apply shadow-lg transform -translate-y-1;
+}
+
+.card-header {
+    @apply px-6 py-4 border-b border-gray-200 bg-gradient-to-r from-blue-50 to-gray-50;
+}
+
+.card-body {
+    @apply p-6;
+}
+
+.btn {
+    @apply px-4 py-2 rounded font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+}
+
+.btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500;
+}
+
+.btn-secondary {
+    @apply bg-green-600 text-white hover:bg-green-700 focus:ring-green-500;
+}
+
+.btn-accent {
+    @apply bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+}
+
+.btn-outline {
+    @apply border border-gray-300 text-gray-700 hover:bg-gray-50 focus:ring-gray-500;
+}
+
+.badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.badge-primary {
+    @apply bg-blue-100 text-blue-800;
+}
+
+.badge-secondary {
+    @apply bg-green-100 text-green-800;
+}
+
+.badge-accent {
+    @apply bg-red-100 text-red-800;
+}
+
+.badge-gray {
+    @apply bg-gray-100 text-gray-800;
+}
+
+.table-container {
+    @apply overflow-x-auto rounded-lg shadow-sm;
+}
+
+.table {
+    @apply min-w-full divide-y divide-gray-200;
+}
+
+.table th {
+    @apply px-4 py-3 bg-gray-50 text-left text-xs font-medium text-gray-500 uppercase tracking-wider;
+}
+
+.table td {
+    @apply px-4 py-3 whitespace-nowrap text-sm text-gray-800;
+}
+
+.table tr {
+    @apply hover:bg-gray-50 transition-colors duration-150;
+}
+
+.form-group {
+    @apply mb-4;
+}
+
+.form-label {
+    @apply block text-sm font-medium text-gray-700 mb-1;
+}
+
+.form-input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-200;
+}
+
+.form-select {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 bg-white;
+}
+
+.form-textarea {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500;
+}
+
+.alert {
+    @apply p-4 rounded-md border;
+}
+
+.alert-success {
+    @apply bg-green-50 border-green-200 text-green-800;
+}
+
+.alert-error {
+    @apply bg-red-50 border-red-200 text-red-800;
+}
+
+.alert-warning {
+    @apply bg-yellow-50 border-yellow-200 text-yellow-800;
+}
+
+.alert-info {
+    @apply bg-blue-50 border-blue-200 text-blue-800;
+}
+
+.animate-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.status-indicator {
+    @apply inline-block w-3 h-3 rounded-full mr-2;
+}
+
+.status-active {
+    @apply bg-green-500;
+}
+
+.status-inactive {
+    @apply bg-gray-400;
+}
+
+.status-warning {
+    @apply bg-yellow-500;
+}
+
+.icon-wrapper {
+    @apply inline-flex items-center justify-center rounded-full p-2;
+}
+
+.icon-wrapper-primary {
+    @apply bg-blue-100 text-blue-600;
+}
+
+.icon-wrapper-secondary {
+    @apply bg-green-100 text-green-600;
+}
+
+.icon-wrapper-accent {
+    @apply bg-red-100 text-red-600;
+}
+
+.loader {
+    @apply animate-spin rounded-full border-t-2 border-b-2 border-blue-500;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400;
+}
+
+@media (max-width: 640px) {
+    .mobile-hide {
+        display: none;
+    }
+    
+    .mobile-stack {
+        @apply flex flex-col space-y-2;
+    }
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    body {
+        @apply bg-white text-black;
+    }
+    
+    .card {
+        @apply shadow-none border;
+    }
+}
